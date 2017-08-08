@@ -44,11 +44,11 @@ With CSS we will style our `<div>` object. In the `main.css` we will reference t
 } 
 ```
 
- :arrow_forward: Change the amount of pixels and/or percentage to the map size you prefer.
+:arrow_forward: Change the amount of pixels and/or percentage to the map size you prefer.
 
 To link our CSS file with our HTML objects we will have to put a link in our HTML file. 
 
- :arrow_forward: Go back to your index.html file and put the link to your CSS file in the `<head>`.
+:arrow_forward: Go back to your index.html file and put the link to your CSS file in the `<head>`.
 
 
 ``` html
@@ -57,9 +57,9 @@ To link our CSS file with our HTML objects we will have to put a link in our HTM
 
 Now we will add the JavaScrip Library Leaflet.js.
 
- :arrow_forward: Go to http://leafletjs.com/download.html to use the Hosted Version of Leaflet.
+:arrow_forward: Go to http://leafletjs.com/download.html to use the Hosted Version of Leaflet.
 
- :arrow_forward: Scroll down and copy the link of the newest leaflet library release:
+:arrow_forward: Scroll down and copy the link of the newest leaflet library release:
 
 ``` html
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.0.3/dist/leaflet.css" />
@@ -124,7 +124,7 @@ For a real map you need a base layer. This is the background of your map made ou
 
 Now you have made your first web map!
 
- :arrow_forward: Open your index.html file in your browser!
+:arrow_forward: Open your index.html file in your browser!
 
 Do you see your map? Great! 
 
@@ -151,16 +151,16 @@ Practice with different tiles, coordinates and zoom levels to make your own base
 
 :arrow_forward: Try to zoom your map to the place where you live or work! 
 
-:arrow_forward: Looking for a specific place to centre on? Find your coordinates here: [http://www.mapcoordinates.net/en](http://www.mapcoordinates.net/en)
+:arrow_forward: Looking for a specific place to centre on? Find your coordinates here: [mapcoordinates.net](http://www.mapcoordinates.net/en)
 
- :arrow_forward: There are many different tile providers! Just copy their example code, replacing your own code starting from `L.tileLayer (... );` Try out some different styles. 
+:arrow_forward: There are many different tile providers! Just copy their example code, replacing your own code starting from `L.tileLayer (... );` Try out some different styles. 
 
 Another free tile provider is [maps.stamen.com](maps.stamen.com). They even provide 3 varieties:
- 
-   * http://tile.stamen.com/toner/{z}/{x}/{y}.png
-   * http://tile.stamen.com/terrain/{z}/{x}/{y}.jpg
-   * http://tile.stamen.com/watercolor/{z}/{x}/{y}.jpg
 
-Or have a look at https://leaflet-extras.github.io/leaflet-providers/preview/ 
+* http://tile.stamen.com/toner/{z}/{x}/{y}.png
+* http://tile.stamen.com/terrain/{z}/{x}/{y}.jpg
+* http://tile.stamen.com/watercolor/{z}/{x}/{y}.jpg
+
+Or have a look at [this Leaflet provider](https://leaflet-extras.github.io/leaflet-providers/preview/).
 
 :arrow_right: Continue to [[Leaflet Step 2]]

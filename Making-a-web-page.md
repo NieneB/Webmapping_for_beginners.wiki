@@ -28,13 +28,13 @@ HTML stands for Hyper Text Markup Language. It is used to give websites structur
 
 **Let's try this!**
 
- :arrow_forward: Open your text editor.
+:arrow_forward: Open your text editor.
 
- :arrow_forward: Copy the previous code into an empty file to make your basic HTML page.
+:arrow_forward: Copy the previous code into an empty file to make your basic HTML page.
 
- :arrow_forward: Save the file in `yourDirectory` and call the file `index.html`.
+:arrow_forward: Save the file in `yourDirectory` and call the file `index.html`.
 
- :arrow_forward: Open your index.html file with your browser.
+:arrow_forward: Open your index.html file with your browser.
 
 [This](https://nieneb.github.io/html_example/) is what it should look like!
 
@@ -56,7 +56,7 @@ HTML stands for Hyper Text Markup Language. It is used to give websites structur
 > 
 > The `<a href=""></a>`tag defines a hyperlink, which is used to link from one page to another.
 
- :arrow_forward: Try to add some more headers and text to your first HTML.
+:arrow_forward: Try to add some more headers and text to your first HTML.
 
 **But this webpage looks really boring!!** True, so let´s continue with CSS. 
 
@@ -106,7 +106,7 @@ or saved in an external file with a .css suffix, and then referenced in the docu
 
 **Let's try it!**
 
- :arrow_forward: Copy this style code into the `<head>` of your index.html page.
+:arrow_forward: Copy this style code into the `<head>` of your index.html page.
 
 ```html
     <style type="text/css">
@@ -121,15 +121,15 @@ or saved in an external file with a .css suffix, and then referenced in the docu
     </style>
 ```
 
- :arrow_forward: Refresh your browser.
+:arrow_forward: Refresh your browser.
 
 [This](https://nieneb.github.io/css_example/) is how it should look like.
 
 ![html_example](img/example_css.png)
 
- :arrow_forward: Play around with the CSS and HTML. Make yourself a nice page! 
+:arrow_forward: Play around with the CSS and HTML. Make yourself a nice page! 
 
-On https://www.w3schools.com/css/ you can find a great overview of all the possibilities with CSS.
+On [w3schools.com](https://www.w3schools.com/css/) you can find a great overview of all the possibilities with CSS.
 
 
 > ### Developer Tools
