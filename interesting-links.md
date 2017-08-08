@@ -1,12 +1,10 @@
-# Interesting links
-
 ## About Web Maps
 
 * http://mapschool.io/
 * http://maptime.io/anatomy-of-a-web-map/
 * https://github.com/veltman/learninglunches/tree/master/maps
 
-## Examples
+#### Examples
 
 
 ## To learn HTML, CSS and JavaScript
@@ -14,18 +12,18 @@
 * Learn basic HTML, CSS and JavaScript. For example at codecademy: https://www.codecademy.com/learn/web
 * [Maptime PDX HTML CSS Crashcourse](https://github.com/mattsayler/Maptime_HTML_CSS_Basics)
 
-### Web-Based Resources
+#### Web-Based Resources
 
-    Mozilla Developer Network (MDN)
-    w3schools
-    CSS-Tricks
-    HTML5 Rocks
+Mozilla Developer Network (MDN)
+w3schools
+CSS-Tricks
+HTML5 Rocks
 
-### Web-Base Programs
+#### Web-Base Programs
 
-    Tree House
-    Code School
-    Codecademy
+Tree House
+Code School
+Codecademy
 
 ## To learn more Leaflet.js Web Mapping
 
@@ -48,27 +46,29 @@
 * follow tutorials on YouTube for example of D3.vienno
 * http://www.d3noob.org/2013/03/a-simple-d3js-map-explained.html
 
-### Tips & Tricks
+## More JS Web Mapping
 
+* [OpenLayers](https://openlayers.org/)
+* [Google Maps](https://developers.google.com/maps/documentation/javascript/)
+* [Mapbox](https://www.mapbox.com/mapbox.js/api/v3.1.1/)
 
-* Do you want to use a special font? check ‘google fonts’
+## Tiles
 
-* On Youtube watch films about web cartography geoJson and Leaflet of Ian Muehlenhaus. https://www.youtube.com/playlist?list=PLOlUoOtyTOXilBfrGanBziU738fyJdFqn
+#### Getting tiles
 
-## Finding tiles
+* http://maps.stamen.com/
+* https://developers.google.com/maps/
 
-http://maps.stamen.com/
-https://developers.google.com/maps/
-
-## Making your own tiles! 
+#### Making your own tiles! 
 
 * [Tilemill](https://tilemill-project.github.io/tilemill/)
 * http://dataforradicals.com/2013/04/16/the-insanely-illustrated-guide-to-your-first-tile-mill-map/ 
-CartoCss
-[Mapbox](https://www.mapbox.com/)
-[CartoDB](https://carto.com/)
-http://developers.cloudmade.com/projects/show/tiles
-https://github.com/b-g/tilehut/tree/master/tutorial
+* CartoCss
+* [Mapbox](https://www.mapbox.com/)
+* [CartoDB](https://carto.com/)
+* http://developers.cloudmade.com/projects/show/tiles
+* https://github.com/b-g/tilehut/tree/master/tutorial
+* [Vector Tile workshop](https://github.com/maptime-ams/vector-tiles-workshop)
 
 
 ## GeoJSON
@@ -83,7 +83,7 @@ Eleborate specification:
 
 * https://tools.ietf.org/html/rfc7946
 
-### How to make a GeoJSON
+#### How to make a GeoJSON
 
 Convert files here:
 
@@ -92,8 +92,6 @@ Convert files here:
 Or draw your own here:
 
 * geojson.io
-
-
 
 
 ## Running a local server
