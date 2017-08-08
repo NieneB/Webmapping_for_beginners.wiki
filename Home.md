@@ -1,5 +1,9 @@
 ## Welcome to the workshop: Webmapping for beginners!
 
+<p align="center"> <img align="center" src="https://raw.githubusercontent.com/NieneB/Webmapping_for_beginners/gh-pages/img/rectangle_color_150_350.png" alt="Foss4G"> </p>
+
+
+
 <p align="center"> <img align="center" src="https://raw.githubusercontent.com/wiki/NieneB/Webmapping_for_beginners/img/maptime-logo.png" alt="Maptime-AMS"> </p>
 
 <p align="center"> <i> Maptime, time for making maps! </i></p>
@@ -12,7 +16,7 @@ Webmapper is a cartographic development and consultancy company based in Utrecht
 
 ## Presentation
 
-This workshop will start with a [presentation]() to introduce the basic concepts that are needed to do this workshop. 
+This workshop will start with a [presentation](https://nieneb.github.io/Webmapping_for_beginners/) to introduce the basic concepts that are needed to do this workshop. 
 
 ## Short outline of the workshop
 
@@ -24,6 +28,7 @@ Therefore we'll start off with a brief introduction into making web pages in gen
 3. In [[Leaflet step 1]] we will set up the basics to show a standard background map with Leaflet.
 4. In [[Leaflet step 2]] we will add markers, circles and polygons to our map.
 5. In [[Leaflet step 3]] we will add a GeoJSON file containing geo-spatial data to our map.
+5. Get familiar with D3 in [[Introduction D3]].
 6. In [[D3 step 1]] we will set up the basics to show a simple world map with D3.
 7. In [[D3 step 2]] we will add extra data from a GeoJSON file to our map and style it based on data attributes. 
 8. In [[D3 step 3]] we will add a data-driven legend to our webpage. 
