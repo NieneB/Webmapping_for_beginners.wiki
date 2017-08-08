@@ -3,7 +3,7 @@ D3 is a open JavaScript library for manipulating documents based on data. D3 sta
 
 ![D3-logo](img/d3-logo.png)
 
-On the website of D3 you can find beautiful examples. Be inspired and have a look at their code! https://github.com/mbostock/d3/wiki/Gallery
+On the website of D3 you can find [beautiful examples](https://github.com/mbostock/d3/wiki/Gallery). Be inspired and have a look at their code! 
 
 In short, D3.js takes in some data and makes a graphic out of it, be it a chart or a map, using [Scalable Vector Graphics](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics). 
 
@@ -22,7 +22,7 @@ In [[D3 step 3]] we will add a data-drive legend to our webpage.
 
 ### Preparation
 
-:arrow_forward:  On your computer create a directory for yourself, where we can work in today. For example:
+:arrow_forward: On your computer create a directory for yourself, where we can work in today. For example:
 
 	/home/niene/Documents/MyFirstWebMap_D3
 
