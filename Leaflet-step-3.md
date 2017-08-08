@@ -3,9 +3,9 @@ In Leaflet step 3 we will add a GeoJSON file containing geo-spatial data to our 
 ### GeoJSON
 
 [GeoJSON](http://geojson.org/) is the standard data type to create web maps with. You can add this data as another map layer.
-The geodata that we want to add will be a GeoJSON file. JSON stands for JavaScript Object Notation. GeoJSON is a format for encoding a variety of geographic data structures.
+The geodata that we want to add will be a GeoJSON file. JSON stands for JavaScript Object Notation. GeoJSON is a format for encoding a variety of geographic data structures. It’s also fairly human readable if you open it in a text editor. 
 
-This is what it looks like:
+This is what  a point feature looks like:
 
 ``` JSON
 {
@@ -19,6 +19,30 @@ This is what it looks like:
   }
 }
 ```
+For a polygon lets use the state of Colorado as an example, because it’s nice and rectangular.
+
+``` JSON
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-102.04,36.99],
+        [-102.04,40.99],
+        [-109.05,40.99],
+        [-109.05,36.99],
+        [-102.04,36.99]
+      ]
+    ]
+  },
+  "properties": {
+    "name": “Colorado"
+    “capital”: “Denver”
+  }
+}
+```
+This means: Draw a polygon by starting from the first point ([-102.04,36.99]), drawing a line to the next point ([-102.04,40.99]), and repeating until the end of the list.
 
 GeoJSON supports the following geometry types: `Point, LineString, Polygon, MultiPoint, MultiLineString, and MultiPolygon`. Geometric objects with additional properties are Feature objects. Sets of features are contained by FeatureCollection objects.
 
