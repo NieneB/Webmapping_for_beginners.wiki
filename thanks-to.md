@@ -1,8 +1,8 @@
 # Thanks to
 In random order:
 
-- Mapschool.io
-- [An Introduction to Leaflet by MaptimeBoston](http://maptimeboston.github.io/leaflet-intro/)
+- All contributors form Mapschool.io
+- MaptimeBoston
 - Lyzi Diamond
 - Wikipedia
 - Leaflet.js
@@ -13,3 +13,4 @@ In random order:
 - Maptime Utrecht
 - Code Academy
 - tutorials of Scott Murray
+- Noah Veltman
