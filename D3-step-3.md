@@ -7,10 +7,10 @@ Wouldn't it be cool to add a legend to this map? Becuase we have no clue which c
 ``` js
 //Create Legend
 var legend = d3.select("body")
-	.append("svg")
-	.attr("class", "legend")
-	.attr("width", 200)
-	.attr("height", 300);
+  .append("svg")
+  .attr("class", "legend")
+  .attr("width", 200)
+  .attr("height", 300);
 ```
 
 :arrow_forward: Use the geoJson data for really creating the legend! After calling the GeoJson data with D3, put the following code in the function. Now check the console in the browser! 
@@ -28,32 +28,32 @@ We can use this information to create a circle and a label for every class!
 
 ``` js
 legend.selectAll("circle")
-	.data(unique_values)
-	.enter()
-	.append("circle")
-	.attr("class", "cl")
-	.attr("cx", 10)
-	.attr("cy", function(d, i) { return i * 30 + 15;})
-	.attr("r", 8)
-	.style("fill", function(d){
-		if (d == "#a") {return "red"}
-		else if (d == "#b") {return "blue"}
-		else { return "yellow"}
-	})
-	.style("opacity", 0.8);
+  .data(unique_values)
+  .enter()
+  .append("circle")
+  .attr("class", "cl")
+  .attr("cx", 10)
+  .attr("cy", function(d, i) { return i * 30 + 15;})
+  .attr("r", 8)
+  .style("fill", function(d){
+    if (d == "#a") {return "red"}
+    else if (d == "#b") {return "blue"}
+    else { return "yellow"}
+  })
+  .style("opacity", 0.8);
 
 legend.selectAll("text")
-	.data(unique_values)
-	.enter()
-	.append("text")
-	.text(function(d){
-		return "class " + d 
-	})
-	.attr("x", 30 )
-	.attr("y", function(d, i) { return i * 30 + 20;})
-	.attr("fill", "#ffffff")
-	.style("text-align","left")
-	.style("font-size", "16px");
+  .data(unique_values)
+  .enter()
+  .append("text")
+  .text(function(d){
+    return "class " + d 
+  })
+  .attr("x", 30 )
+  .attr("y", function(d, i) { return i * 30 + 20;})
+  .attr("fill", "#ffffff")
+  .style("text-align","left")
+  .style("font-size", "16px");
 ``` 
 
 As you can see there are more classes then just #a and #b. 
