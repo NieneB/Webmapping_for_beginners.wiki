@@ -6,6 +6,12 @@
 
 #### Examples
 
+* https://www.mapbox.com/gallery/
+* https://mapzen.com/products/maps/
+* https://osmbuildings.org/
+* https://parallel.co.uk/
+
+
 
 ## To learn HTML, CSS and JavaScript
 
@@ -45,6 +51,10 @@ Codecademy
 * Book: interactive data visualization Scott Murray. Or on-line via http://alignedleft.com/tutorials/d3/about
 * follow tutorials on YouTube for example of D3.vienno
 * http://www.d3noob.org/2013/03/a-simple-d3js-map-explained.html
+* https://www.toptal.com/javascript/a-map-to-perfection-using-d3-js-to-make-beautiful-web-maps
+* http://maptimeboston.github.io/d3-maptime/
+* https://bost.ocks.org/mike/map/
+* http://www.digital-geography.com/d3-js-mapping-tutorial-1-set-initial-webmap/#.WYmUqydLdhE
 
 ## More JS Web Mapping
 
@@ -63,7 +73,6 @@ Codecademy
 
 * [Tilemill](https://tilemill-project.github.io/tilemill/)
 * http://dataforradicals.com/2013/04/16/the-insanely-illustrated-guide-to-your-first-tile-mill-map/ 
-* CartoCss
 * [Mapbox](https://www.mapbox.com/)
 * [CartoDB](https://carto.com/)
 * http://developers.cloudmade.com/projects/show/tiles
@@ -72,26 +81,15 @@ Codecademy
 
 
 ## GeoJSON
-Do you want to know more about geojson have a look at:
 
-* https://en.wikipedia.org/wiki/GeoJSON
-
-The format specifications:
-* http://geojson.org/
-
-Eleborate specification:
-
-* https://tools.ietf.org/html/rfc7946
+* Do you want to know more about geojson have a look at: https://en.wikipedia.org/wiki/GeoJSON
+* The format specifications: http://geojson.org/
+* Eleborate specification: https://tools.ietf.org/html/rfc7946
 
 #### How to make a GeoJSON
 
-Convert files here:
-
-* [OGRE](http://ogre.adc4gis.com/)
-
-Or draw your own here:
-
-* geojson.io
+* Convert files here: [OGRE](http://ogre.adc4gis.com/)
+* Or draw your own here: geojson.io
 
 
 ## Running a local server
