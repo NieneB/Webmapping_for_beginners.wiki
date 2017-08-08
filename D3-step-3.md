@@ -62,3 +62,12 @@ As you can see there are more classes then just #a and #b.
 
 ### Adding a TimeScale graph
 
+
+
+
+
+
+
+:arrow_right: Put your map online with the [[Hosting on Github]] tutorial!
+
+:arrow_right: or do the [[D3 Advanced]] assignments.

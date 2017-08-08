@@ -1,7 +1,7 @@
 ### Extra data
 Now we will load the Squatch Watch Data and visualize it as circles on our map. (from the leaflet starter workshop)
 
-:arrow_forward: Download the dataset from https://github.com/NieneB/Webmapping_for_beginners/tree/gh-pages/data
+:arrow_forward: Download the [BFRO dataset](https://github.com/NieneB/Webmapping_for_beginners/blob/gh-pages/workshop/data/All_BFRO_Reports_points.geojson)
 
 :arrow_forward: Place the All_BFRO_Reports_points.geojson file in `yourDirectory`.
 
@@ -12,22 +12,22 @@ Now we will load the Squatch Watch Data and visualize it as circles on our map. 
 var layerYeti = svg.append('g');
 
 d3.json("All_BFRO_Reports_points.geojson", function(data){
-	//Create a circle for each city
-	layerYeti.selectAll("circle")
-		.data(data.features)
-		.enter()
-		.append("circle")
-		.attr("cx", function(d) {
-			//[0] returns the first coordinate (x) of the projected value
-			return projection(d.geometry.coordinates)[0];
-		})
-		.attr("cy", function(d) {
-			//[1] returns the second coordinate (y) of the projected value
-			return projection(d.geometry.coordinates)[1];
-		})
-		.attr("r", 2)
-		.style("fill", "blue")
-		.style("opacity", 0.75);
+  //Create a circle for each city
+  layerYeti.selectAll("circle")
+    .data(data.features)
+    .enter()
+    .append("circle")
+    .attr("cx", function(d) {
+      //[0] returns the first coordinate (x) of the projected value
+      return projection(d.geometry.coordinates)[0];
+    })
+    .attr("cy", function(d) {
+      //[1] returns the second coordinate (y) of the projected value
+      return projection(d.geometry.coordinates)[1];
+    })
+    .attr("r", 2)
+    .style("fill", "blue")
+    .style("opacity", 0.75);
 });
 ```
 What did we do?
@@ -38,22 +38,22 @@ What did we do?
 
 ```js
 d3.json("All_BFRO_Reports_points.geojson", function(data){
-	//Create a circle for each city
-	layerYeti.selectAll("circle")
-		.data(data.features)
-		.enter()
-		.append("circle")
+  //Create a circle for each city
+  layerYeti.selectAll("circle")
+    .data(data.features)
+    .enter()
+    .append("circle")
 ```
 :information_source: The circles need a location, so assigning it a "cx" and "cy" attribute is required. We use the geometry coordinates for that of course, and our projection object, which we created before and also used for our world map! the function takes all the features, calls is 'd' and by accessing d.geometry.coordinates[0] we will get the x coordinate of each point! The same is done for the y coordinate of course. 
 
 ```js
 .attr("cx", function(d) {
-	//[0] returns the first coordinate (x) of the projected value
-	return projection(d.geometry.coordinates)[0];
+  //[0] returns the first coordinate (x) of the projected value
+  return projection(d.geometry.coordinates)[0];
 })
 .attr("cy", function(d) {
-	//[1] returns the second coordinate (y) of the projected value
-	return projection(d.geometry.coordinates)[1];
+  //[1] returns the second coordinate (y) of the projected value
+  return projection(d.geometry.coordinates)[1];
 })
 ```
 
@@ -70,16 +70,16 @@ Now work on our map a bit:
 
 ``` js
 var projection = d3.geoMercator()
-	.center([ -100, 45 ])
-	.translate([ w/2, h/2 ])
-	.scale([ w/2 ]);
+  .center([ -100, 45 ])
+  .translate([ w/2, h/2 ])
+  .scale([ w/2 ]);
 ```
 :arrow_forward: Maybe you want to make the map bigger now? 
 
 ``` js
 //Width and height
-	var w = 1000;
-	var h = 800;
+  var w = 1000;
+  var h = 800;
 ```
 
 ### Data Driven Styling
@@ -113,12 +113,12 @@ This is what it looks like:
 ``` js
 //Call the geojson data
 d3.json("All_BFRO_Reports_points.geojson", function(data){
-	
-	//view the data
-	console.log(data);
+  
+  //view the data
+  console.log(data);
 
-	//Create a circle for each city
-	layerYeti.selectAll("circle")
+  //Create a circle for each city
+  layerYeti.selectAll("circle")
 ```
 
 :arrow_forward: Go to the browser, refresh and open the debugger. Go to the `Web console` tab. Here you will see your Object printed.
@@ -131,16 +131,16 @@ d3.json("All_BFRO_Reports_points.geojson", function(data){
 The GeoJSON FeatureCollection contains Features which each exist out of properties and a geometry. 
 In our case the properties contain:
 
-	- name
-	- styleUrl
-	- styleHash
-	- StyleMapHash
-	- description
-	- timestamp
-	- stroke-width
-	- fill
-	- fill-opacity
-	- visibility
+  - name
+  - styleUrl
+  - styleHash
+  - StyleMapHash
+  - description
+  - timestamp
+  - stroke-width
+  - fill
+  - fill-opacity
+  - visibility
 
 A lot of it is not usable, but is used by the BFRO themselves. We will now focus on the styleUrl property, because these contain the classification labels! 
 
@@ -150,9 +150,9 @@ Let's try to give each point a different colour according to their classificatio
 
 ``` js
 .style("fill", function(d){
-	if (d.properties.styleUrl == "#a") {return "red"}
-	else if (d.properties.styleUrl == "#b") {return "blue"}
-	else { return "yellow"}
+  if (d.properties.styleUrl == "#a") {return "red"}
+  else if (d.properties.styleUrl == "#b") {return "blue"}
+  else { return "yellow"}
 })
 ```
 

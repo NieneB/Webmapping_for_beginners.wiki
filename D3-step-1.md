@@ -10,14 +10,15 @@ In D3 step 1 we will set up the basics to show a simple map with D3.
 
 ``` html
 <!doctype html>
+<html lang="nl">
 <html>
-	<head>
-		<meta charset="utf-8">
-		<title>basic HTML</title> 
-	</head>
-	<body>
-		<h1>Example</h1>
-	</body>
+  <head>
+    <meta charset="utf-8">
+    <title>basic HTML</title> 
+  </head>
+  <body>
+    <h1>Example</h1>
+  </body>
 </html>
 ```
 
@@ -39,15 +40,15 @@ Now your file will look like:
 <!doctype html>
 <html lang="nl">
 <html>
-	<head>
-		<meta charset="utf-8">
-		<title>My first map in D3</title> 
-	</head>
-	<body>
-		<H1>Example</H1>
-		<script src="//d3js.org/d3.v4.min.js"></script> 
-		<script> your code goes here </script>
-	</body>
+  <head>
+    <meta charset="utf-8">
+    <title>My first map in D3</title> 
+  </head>
+  <body>
+    <H1>Example</H1>
+    <script src="//d3js.org/d3.v4.min.js"></script> 
+    <script> your code goes here </script>
+  </body>
 </html>
 ```
 The basics are done! Let's start the code!
@@ -58,25 +59,25 @@ The basics are done! Let's start the code!
 
 ``` js
 <script> 
-	//Width and height
-	var w = 500;
-	var h = 300;
+  //Width and height
+  var w = 500;
+  var h = 300;
 
-	//Define map projection
-	var projection = d3.geoMercator()
-		.center([ 30, 40 ])
-		.translate([ w/2, h/2 ])
-		.scale([ w/4 ]);
+  //Define map projection
+  var projection = d3.geoMercator()
+    .center([ 30, 40 ])
+    .translate([ w/2, h/2 ])
+    .scale([ w/4 ]);
 
-	//Define path generator
-	var path = d3.geoPath()
-		.projection(projection);
+  //Define path generator
+  var path = d3.geoPath()
+    .projection(projection);
 
-	//Create SVG
-	var svg = d3.select("body")
-		.append("svg")
-		.attr("width", w)
-		.attr("height", h);
+  //Create SVG
+  var svg = d3.select("body")
+    .append("svg")
+    .attr("width", w)
+    .attr("height", h);
 </script>
 ```
 
@@ -109,9 +110,9 @@ var h = 300;
 ``` js
 //Define map projection
 var projection = d3.geoMercator()
-	.center([30, 40])
-	.translate([ w/2, h/2 ])
-	.scale([ w/7 ]);
+  .center([30, 40])
+  .translate([ w/2, h/2 ])
+  .scale([ w/7 ]);
 ```
 
 :information_source: When the projection is created we can use it to transform our geographic data to SVG with the help of `D3.geoPath` 
@@ -119,7 +120,7 @@ var projection = d3.geoMercator()
 ``` js
 //Define path generator
 var path = d3.geoPath()
-	.projection(projection);
+  .projection(projection);
 ``` 
 
 :information_source:  Next, we create our 'canvas' where we will display our map. You create a variable and give it a name, for example *svg*. 
@@ -131,13 +132,13 @@ var path = d3.geoPath()
 :information_source: `append`, appends a SVG to the 'canvas' called *svg* 
 
 :information_source:  next we also provide the `attr` (attributes), width and height.
-	
+  
 ``` js
 //Create SVG
 var svg = d3.select("body")
-	.append("svg")
-	.attr("width", w)
-	.attr("height", h);
+  .append("svg")
+  .attr("width", w)
+  .attr("height", h);
 ``` 
 
 
@@ -158,24 +159,24 @@ var svg = d3.select("body")
 >
 > ``` js
 > var myCar = new Object()
-> 	.make = 'Ford'
-> 	.model = 'Mustang'
-> 	.year = 1969;
+>   .make = 'Ford'
+>   .model = 'Mustang'
+>   .year = 1969;
 > ```
 >
 > Do you see the similarities with our code? Instead of creating an Object, we created a d3.geoMercator object!
 >
 > ``` js
 > var projection = d3.geoMercator()
-> 	.center([30, 40])
-> 	.translate([ w/2, h/2 ])
-> 	.scale([ w/7 ]);
+>   .center([30, 40])
+>   .translate([ w/2, h/2 ])
+>   .scale([ w/7 ]);
 > ```
 > You access the properties of an object with a simple dot-notation: ` objectName.propertyName`. So requesting the cars model would be:
 >
 > ``` js
 > myCar.model;
-> 	'Mustang'
+>   'Mustang'
 > ```
 > We also do this in our code! You will see this happening in the next parts. 
 
@@ -183,7 +184,7 @@ var svg = d3.select("body")
 ### Adding Data
 To 'bind' your data to the DOM is the next step. With D3 you can connect data like .csv or in our case a GeoJSON file. We will use a GeoJSON with the country shapes of the whole world!
 
-:arrow_forward: Download [this dataset](https://raw.githubusercontent.com/NieneB/Webmapping_for_beginners/gh-pages/data/world.geojson) with the all the countries of the world. 
+:arrow_forward: Download [this dataset](https://raw.githubusercontent.com/NieneB/Webmapping_for_beginners/gh-pages/workshop/data/world.geojson) with the all the countries of the world. 
 
 :arrow_forward: Right click: `Save Page As...`
 
@@ -197,12 +198,12 @@ var layerWorld = svg.append('g');
 
 //Load in GeoJSON data
 d3.json("world.geojson", function(json) {
-	//Bind data and create one path per GeoJSON feature
-	layerWorld.selectAll("path")
-		.data(json.features)
-		.enter()
-		.append("path")
-		.attr("d", path);
+  //Bind data and create one path per GeoJSON feature
+  layerWorld.selectAll("path")
+    .data(json.features)
+    .enter()
+    .append("path")
+    .attr("d", path);
 }); 
 ```
 :arrow_forward: Check in your browser if you see a world map.
@@ -254,13 +255,13 @@ If you open the console and look at the DOM inspector you will see a `<path>` ob
 
 :arrow_forward: For example, try to zoom in on the Netherlands or the US!
 
-You can find lat long coordinates with [this website](http://www.latlong.net/) easily. 	
+You can find lat long coordinates with [this website](http://www.latlong.net/) easily.  
 
 ``` js
 var projection = d3.geoMercator()
-	.center([4, 52])
-	.translate([ w/2, h/2 ])
-	.scale(1000);
+  .center([4, 52])
+  .translate([ w/2, h/2 ])
+  .scale(1000);
 ```
 
 :arrow_forward: Now really try to pimp your map here! Change the colours and play around with the style attributes! 
@@ -269,12 +270,12 @@ For example, change the background of your web page to black, and give the world
 
 ``` html
 <style type="text/css">
-	body {
-		background-color: #000000
-	}
-	h1 { 
-		color: #ffffff
-	}
+  body {
+    background-color: #000000
+  }
+  h1 { 
+    color: #ffffff
+  }
 </style>
 ``` 
 
@@ -295,58 +296,58 @@ This should be your code now:
 ``` html
 <!doctype html>
 <html>
-	<head>
-		<meta charset="utf-8">
-		<title>basic HTML</title> 
-		<script src="https://d3js.org/d3.v4.min.js"></script>
-		<style type="text/css">
-			body {
-				background-color: #000000
-			}
-			h1 { 
-				color: #ffffff
-			}
-		</style>
-	</head>
-	<body>
-		<h1>Example</h1>
-		<script> 
-			//Width and height
-			var w = 1000;
-			var h = 800;
+  <head>
+    <meta charset="utf-8">
+    <title>basic HTML</title> 
+    <script src="https://d3js.org/d3.v4.min.js"></script>
+    <style type="text/css">
+      body {
+        background-color: #000000
+      }
+      h1 { 
+        color: #ffffff
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Example</h1>
+    <script> 
+      //Width and height
+      var w = 1000;
+      var h = 800;
 
-			//Define map projection
-			var projection = d3.geoMercator()
-				.center([ -100, 45 ])
-				.translate([ w/2, h/2 ])
-				.scale([ w/2 ]);
+      //Define map projection
+      var projection = d3.geoMercator()
+        .center([ -100, 45 ])
+        .translate([ w/2, h/2 ])
+        .scale([ w/2 ]);
 
-			//Define path generator
-			var path = d3.geoPath()
-				.projection(projection);
+      //Define path generator
+      var path = d3.geoPath()
+        .projection(projection);
 
-			//Create SVG
-			var svg = d3.select("body")
-				.append("svg")
-				.attr("width", w)
-				.attr("height", h);
+      //Create SVG
+      var svg = d3.select("body")
+        .append("svg")
+        .attr("width", w)
+        .attr("height", h);
 
-			// create a new SVG group element
-			var layerWorld = svg.append('g');
+      // create a new SVG group element
+      var layerWorld = svg.append('g');
 
-			//Load in GeoJSON data
-			d3.json("world.geojson", function(json) {
-				//Bind data and create one path per GeoJSON feature
-				layerWorld.selectAll("path")
-					 .data(json.features)
-					 .enter()
-					 .append("path")
-					 .attr("d", path)
-					 .style("fill", "#313030")
-					 .style("stroke", "#5a5959");
-			}); 
-		</script>
-	</body>
+      //Load in GeoJSON data
+      d3.json("world.geojson", function(json) {
+        //Bind data and create one path per GeoJSON feature
+        layerWorld.selectAll("path")
+           .data(json.features)
+           .enter()
+           .append("path")
+           .attr("d", path)
+           .style("fill", "#313030")
+           .style("stroke", "#5a5959");
+      }); 
+    </script>
+  </body>
 </html>
 ```
 
