@@ -1,6 +1,5 @@
 In Leaflet step 1 we will set up the basics to show a standard background map with Leaflet.
 
-
 ## Setting up the basics 
 
 :arrow_forward: Open your text editor.
@@ -9,13 +8,13 @@ In Leaflet step 1 we will set up the basics to show a standard background map wi
 
 ``` html
 <!DOCTYPE html>
-	<html>
-		<head>
-			<title> My title </title>
-		</head>
-	<body>
-		<H1>Example</H1>
-	</body>
+  <html>
+    <head>
+      <title> My title </title>
+    </head>
+  <body>
+    <H1>Example</H1>
+  </body>
 </html>
 ```
 
@@ -40,8 +39,8 @@ With CSS we will style our `<div>` object. In the `main.css` we will reference t
 
 ``` css
 #map { 
-	height: 500px; 
-	width:100%;
+  height: 500px; 
+  width:100%;
 } 
 ```
 
@@ -77,16 +76,16 @@ Now you will have:
 ``` html
 <!doctype html>
 <html>
-	<head>
-		<title>My first Leaflet map</title>  
-		<link rel="stylesheet" href="https://unpkg.com/leaflet@1.0.3/dist/leaflet.css" />
-		<link rel="stylesheet" href="main.css"/>
-	</head>
-	<body>
-		<H1>example</H1>
-		<div id="map"></div>
-		<script src="https://unpkg.com/leaflet@1.0.3/dist/leaflet.js"></script>
-	</body>
+  <head>
+    <title>My first Leaflet map</title>  
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.0.3/dist/leaflet.css" />
+    <link rel="stylesheet" href="main.css"/>
+  </head>
+  <body>
+    <H1>example</H1>
+    <div id="map"></div>
+    <script src="https://unpkg.com/leaflet@1.0.3/dist/leaflet.js"></script>
+  </body>
 </html>
 ```
 
@@ -100,17 +99,17 @@ For a real map you need a base layer. This is the background of your map made ou
 
 ``` js
 <script>
-	//initialize the map         
-	var map = L.map('map').setView([42.3600825, -71.0588801], 12);
-	
-	//Create baselayer - tiles         
-	var backgroundMap = L.tileLayer('http://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png',{
-		mattribution: '<a href="http://openstreetmap.org">OpenStreetMap</a>contributors, <a href="http://creativecommons.org/licenses/by-sa/2.0/">CC-BY-SA</a>',
-		maxZoom: 19
-		}
-	);
-	
-	backgroundMap.addTo(map);
+  //initialize the map         
+  var map = L.map('map').setView([42.3600825, -71.0588801], 12);
+  
+  //Create baselayer - tiles         
+  var backgroundMap = L.tileLayer('http://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png',{
+    mattribution: '<a href="http://openstreetmap.org">OpenStreetMap</a>contributors, <a href="http://creativecommons.org/licenses/by-sa/2.0/">CC-BY-SA</a>',
+    maxZoom: 19
+    }
+  );
+  
+  backgroundMap.addTo(map);
 </script>
 ``` 
 

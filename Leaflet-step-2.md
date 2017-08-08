@@ -41,9 +41,9 @@ brewery.bindPopup(popup);
 
 ``` js
 var circle = L.circle([42.359116, -71.049592], 500, {
-	color: 'red',
-	fillColor: '#f03',
-	fillOpacity: 0.5
+  color: 'red',
+  fillColor: '#f03',
+  fillOpacity: 0.5
 }).addTo(map);
 ``` 
 
@@ -51,66 +51,66 @@ var circle = L.circle([42.359116, -71.049592], 500, {
 
 ``` js
 var polygon = L.polygon([
-	[42.349239, -71.041342],
-	[42.346868, -71.034396],
-	[42.359116, -71.049592]
+  [42.349239, -71.041342],
+  [42.346868, -71.034396],
+  [42.359116, -71.049592]
 ]).addTo(map);
 ```
 Your script should look like the following:
 
 ``` js
 <script>
-	//initialize the map
-	var map = L.map('map').setView([42.3600825, -71.0588801], 12);
-	
-	//Create baselayer - tiles
-	var backgroundMap = L.tileLayer('http://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png', {
-		attribution: '<a href="http://openstreetmap.org">OpenStreetMap</a>contributors, <a href="http://creativecommons.org/licenses/by-sa/2.0/">CC-BY-SA</a>',
-		maxZoom: 19
-	});
-	
-	backgroundMap.addTo(map);
-	
-	//Add markers
-	var brewery = L.marker([42.346868, -71.034396]).addTo(map);
-	brewery.addTo(map);
-	
-	var aquarium = L.marker([42.359116, -71.049592]);
-	aquarium.addTo(map);
-	
-	var hotel = L.marker([42.351340, -71.040495]);
-	hotel.addTo(map);
-	
-	var harvard = L.marker([42.376979, -71.116617]);
-	harvard.addTo(map);
-	
-	//Add pop-ups
-	var popup = "The Harpoon Brewery.";
-	brewery.bindPopup(popup);
-	
-	var popup1 = "Do you sleep in the SeaPort Hotel?";
-	hotel.bindPopup(popup1)
-	
-	var popup2 = "The New England Aquarium.";
-	aquarium.bindPopup(popup2);
-	
-	var popup3 = "The Harvard University.";
-	harvard.bindPopup(popup3);
-	
-	//add a circle
-	var circle = L.circle([42.359116, -71.049592], 4500, {
-		color: 'red',
-		fillColor: '#f03',
-		fillOpacity: 0.5
-	}).addTo(map);  
-	
-	//add a polygon   
-	var polygon = L.polygon([
-		[42.346868, -71.034396],
-		[42.351340, -71.040495],
-		[42.359116, -71.049592],
-		[42.376979, -71.116617]
-	]).addTo(map);
+  //initialize the map
+  var map = L.map('map').setView([42.3600825, -71.0588801], 12);
+  
+  //Create baselayer - tiles
+  var backgroundMap = L.tileLayer('http://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png', {
+    attribution: '<a href="http://openstreetmap.org">OpenStreetMap</a>contributors, <a href="http://creativecommons.org/licenses/by-sa/2.0/">CC-BY-SA</a>',
+    maxZoom: 19
+  });
+  
+  backgroundMap.addTo(map);
+  
+  //Add markers
+  var brewery = L.marker([42.346868, -71.034396]).addTo(map);
+  brewery.addTo(map);
+  
+  var aquarium = L.marker([42.359116, -71.049592]);
+  aquarium.addTo(map);
+  
+  var hotel = L.marker([42.351340, -71.040495]);
+  hotel.addTo(map);
+  
+  var harvard = L.marker([42.376979, -71.116617]);
+  harvard.addTo(map);
+  
+  //Add pop-ups
+  var popup = "The Harpoon Brewery.";
+  brewery.bindPopup(popup);
+  
+  var popup1 = "Do you sleep in the SeaPort Hotel?";
+  hotel.bindPopup(popup1)
+  
+  var popup2 = "The New England Aquarium.";
+  aquarium.bindPopup(popup2);
+  
+  var popup3 = "The Harvard University.";
+  harvard.bindPopup(popup3);
+  
+  //add a circle
+  var circle = L.circle([42.359116, -71.049592], 4500, {
+    color: 'red',
+    fillColor: '#f03',
+    fillOpacity: 0.5
+  }).addTo(map);  
+  
+  //add a polygon   
+  var polygon = L.polygon([
+    [42.346868, -71.034396],
+    [42.351340, -71.040495],
+    [42.359116, -71.049592],
+    [42.376979, -71.116617]
+  ]).addTo(map);
 </script>
 ```
 
