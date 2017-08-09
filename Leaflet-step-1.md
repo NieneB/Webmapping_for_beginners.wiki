@@ -104,6 +104,7 @@ For a real map you need a base layer. This is the reference of your map applicat
   
   //Create baselayer - tiles         
   var backgroundMap = L.tileLayer('http://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png',{
+    subdomains: 'abcd',
     attribution: '<a href="http://openstreetmap.org">OpenStreetMap</a>contributors, <a href="http://creativecommons.org/licenses/by-sa/2.0/">CC-BY-SA</a>',
     maxZoom: 19
     }
