@@ -55,7 +55,7 @@ The GeoJSON format specification can be found [here](http://geojson.org/) and [h
 We prepared a dataset for you that contains the viewing sites of bigfoot! The dataset is downloaded on the 3th of May 2017 from the BFRO database. The [BFRO](https://www.bfro.net/) is the only scientific research organization exploring the bigfoot mystery. Data is collected from 1995 till now. We pre-processed their data and exported it to a geojson file. If you want to know more about the Database history or the classification of the data have a look at the [BRFO documentation](https://www.bfro.net/GDB/classify.asp).
 
 
-For inspiration: the following map is was also made from this dataset.
+For inspiration: the following map by [Joshua Stevens](http://www.joshuastevens.net/visualization/squatch-watch-92-years-of-bigfoot-sightings-in-us-and-canada/) was also made from this dataset.
 
 ![bigfoot](http://thumbnails.visually.netdna-cdn.com/SquatchWatch92YearsofBigfootSightingsintheUSandCanada_523b7482cc497.png)
 
