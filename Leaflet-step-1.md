@@ -161,6 +161,6 @@ Another free tile provider is [maps.stamen.com](maps.stamen.com). They even prov
 * http://tile.stamen.com/terrain/{z}/{x}/{y}.jpg
 * http://tile.stamen.com/watercolor/{z}/{x}/{y}.jpg
 
-Or have a look at [this Leaflet provider](https://leaflet-extras.github.io/leaflet-providers/preview/).
+Or have a look at this [Leaflet provider preview](https://leaflet-extras.github.io/leaflet-providers/preview/) application.
 
 :arrow_right: Continue to [[Leaflet Step 2]]
