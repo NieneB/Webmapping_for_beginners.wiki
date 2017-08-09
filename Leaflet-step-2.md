@@ -1,9 +1,9 @@
 In [[Leaflet step 2]] we will add markers, circles and polygons to our map.
 
 ### Vector Data vs Raster data
-Our background map tiles are static raster images. In the next part we will add markers, circles and polygons which are vector based data. In [[Leaflet step 3]] we will even add a GeoJSON file which is also vector based. 
+Our reference map consists of multiple tiles: static raster images. If you zoom or pan the map, new raster images are loaded into view. In this step, we will use native Leaflet JS functionality to draw markers, circles and polygons: vector objects. If you zoom or pan the map, these vector objects simply scale or move along. In [[Leaflet step 3]] we will even add more vector objects from a separate GeoJSON file.
 
-**Raster** data is like a picture that you would take with a digital camera: at the lowest level of abstraction, it is a list of pixels with values. When you ‘zoom in’ and look closer at raster data, at some point you’ll see these discrete pixels, and it will look pixelated.
+**Raster** data is like a picture that you would take with a digital camera: at the lowest level of abstraction, it is a list of pixels with values. When you ‘zoom in’ and look closer at raster data using an image viewer application, at some point you’ll see these discrete pixels, and it will look pixelated.
 
 ![raster](img/raster_data.png)
 
