@@ -36,12 +36,14 @@ Then the GeoJSON layer gets an L.marker instead of a L.circleMarker and the icon
 # Multiple layers!
 
       var backgroundMap = L.tileLayer('http://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png', {
+        subdomains: 'abcd',
         attribution: '<a href="http://openstreetmap.org">OpenStreetMap</a>contributors, <a href="http://creativecommons.org/licenses/by-sa/2.0/">CC-BY-SA</a>',
         maxZoom: 19
       });
       
       
-      var secondLayer = L.tileLayer(' http://tile.stamen.com/toner/{z}/{x}/{y}.png', {
+      var secondLayer = L.tileLayer(' http://{s}.tile.stamen.com/toner/{z}/{x}/{y}.png', {
+        subdomains: 'abcd',
         maxZoom: 19
       });
       
