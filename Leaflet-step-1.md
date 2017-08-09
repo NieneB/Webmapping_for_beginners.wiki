@@ -62,8 +62,8 @@ Now we will add the JavaScrip Library Leaflet.js.
 :arrow_forward: Scroll down and copy the link of the newest leaflet library release:
 
 ``` html
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.0.3/dist/leaflet.css" />
-<script src="https://unpkg.com/leaflet@1.0.3/dist/leaflet.js"></script>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.2.0/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.2.0/dist/leaflet.js"></script>
 ```
 :arrow_forward: Place the `leaflet.css Link` in the `<head>` of your html file.
 
@@ -78,13 +78,13 @@ Now you will have:
 <html>
   <head>
     <title>My first Leaflet map</title>  
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.0.3/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.2.0/dist/leaflet.css" />
     <link rel="stylesheet" href="main.css"/>
   </head>
   <body>
     <H1>example</H1>
     <div id="map"></div>
-    <script src="https://unpkg.com/leaflet@1.0.3/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet@1.2.0/dist/leaflet.js"></script>
   </body>
 </html>
 ```
@@ -93,7 +93,7 @@ The basics are done!
 
 ## Adding a base layer
 
-For a real map you need a base layer. This is the background of your map made out of png tiles, which are quick to load!
+For a real map you need a base layer. This is the reference of your map application and consists of multiple PNG images, so-called 'tiles', which are quick to load!
 
 :arrow_forward: Put the following script in the body and save your index.html file. 
 
@@ -104,14 +104,14 @@ For a real map you need a base layer. This is the background of your map made ou
   
   //Create baselayer - tiles         
   var backgroundMap = L.tileLayer('http://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png',{
-    mattribution: '<a href="http://openstreetmap.org">OpenStreetMap</a>contributors, <a href="http://creativecommons.org/licenses/by-sa/2.0/">CC-BY-SA</a>',
+    attribution: '<a href="http://openstreetmap.org">OpenStreetMap</a>contributors, <a href="http://creativecommons.org/licenses/by-sa/2.0/">CC-BY-SA</a>',
     maxZoom: 19
     }
   );
   
   backgroundMap.addTo(map);
 </script>
-``` 
+```
 
 :information_source: `var map =  L.map("map")` initializes the `map` variable and links it to our `<div id="map"></div>`. This will link the map content to the `<div>` content.
 
