@@ -351,4 +351,94 @@ This should be your code now:
 </html>
 ```
 
+## Interactivity: Mouse over action!
+
+Wouldn't it be cool to add some animation to your map? Make it react to our mouse actions?
+
+Let's see, when the mouse moves over the world map, we can create a function for it.
+This is a function for the things that have to happen when the mouse moves over a country:
+
+```js
+// Create Event Handlers for mouse
+function handleMouseOver(d, i) {  // Add interactivity
+// Use D3 to select element, change color 
+  d3.select(this)
+    .style("fill", "orange");
+```
+
+Pretty straight forward no? 
+
+:information_source: So what does it do, the function is called `handleMouseOver` and takes has no arguments. 
+:information_source: With d3 we select the object the mouse is on and give it a new style property. `"fill" , "orange"`
+
+This only a javaScript function. You can add it to your code, but nothing will happen untill you call the function somewere else. We need to add it to the world map objects. 
+
+```js
+layerWorld.selectAll("path")
+           .data(json.features)
+           .enter()
+           .append("path")
+           .attr("d", path)
+           .style("fill", "#313030")
+           .style("stroke", "#5a5959")
+           .on("mouseover", handleMouseOver);
+```
+
+Now see what happens on your map when you move your mouse around!
+Of course we also want the color to dissapear again. For this we need a new function for the mouseout action.
+We call this function `handleMouseOut`
+
+```js
+function handleMouseOut(d, i) {
+// Use D3 to select element, change color back to normal
+  d3.select(this)
+    .style("fill", "#313030")
+};
+```
+And add the action to our layerWorld! 
+
+```js
+  .on("mouseout", handleMouseOut);
+```
+
+## Chloropleth
+The world.geojson contains a lot of information. We can use these attributes to style the map.
+Let's try to make a cloropleth out of our world map. 
+
+:arrow_forward: First, center the map in your browser, so you can view the whole world in your screen!!
+This is difficult, but go ahead and try!
+
+To make a color scheme we need an extra d3 package. The scale-chromatic library. This contains several color scales. Have a look at https://github.com/d3/d3-scale-chromatic for all the possibilities! 
+
+:arrow_forward: Put the library in the `<head>` of your index.html
+
+```html
+<script src="https://d3js.org/d3-scale-chromatic.v1.min.js"></script>
+```
+
+:arrow_forward: with the following code you create a color range!
+
+``` 
+var color = d3.scaleThreshold()
+    .domain(d3.range(0, 8))
+    .range(d3.schemeBlues[8]);
+
+:information_source: the `.domain` is the data range, the attribute we use only has values from 0 to 8. Note! If you take another attribute you should also adjust the domain accordingly!
+
+:information_source: the `.range` is the color range. We use the Blue schema with 8 steps. 
+
+:information_source: The d3.scaleTreshold() fucntion converts our domain to our range. Here it is exactly the same, but your domain can be much bigger or smaller. The threshold scale allows you to specify arbitrary breaks in continuous data. 
+
+Have a look at https://github.com/d3/d3-scale for all the D3 scales available! 
+
+:arrow_forward: Now we still need to add a function to our paths that gives it the right color on the attributes. Change the `.style("fill", "#313030")` to:
+
+```js
+.style("fill", function(d){
+      return color(d.properties.mapcolor7)
+    })
+```
+
+
+
 :arrow_right: Continue to [[D3 Step 2]]

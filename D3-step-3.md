@@ -60,12 +60,6 @@ As you can see there are more classes then just #a and #b.
 
 :arrow_forward: Give all other classes their own color. The points on the map, as well as the circles in the legend!
 
-### Adding a TimeScale graph
-
-
-
-
-
 
 
 :arrow_right: Put your map online with the [[Hosting on Github]] tutorial!
