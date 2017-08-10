@@ -372,7 +372,7 @@ Pretty straight forward no?
 
 :information_source: With d3 we select the object the mouse is on and give it a new style property. `"fill" , "orange"`
 
-This only a javaScript function. You can add it to your code, but nothing will happen untill you call the function somewere else.
+This only a javaScript function. You can add it to your code, but nothing will happen until you call the function somewhere else.
 
 :arrow_forward: Lets add it to the world map paths! 
 
@@ -388,7 +388,7 @@ layerWorld.selectAll("path")
 ```
 
 Now see what happens on your map when you move your mouse around!
-Of course we also want the color to dissapear again. For this we need a new function for the mouseout action.
+Of course we also want the color to disappear again. For this we need a new function for the mouse-out action.
 We call this function `handleMouseOut`.
 
 :arrow_forward: Add it to your code. 
@@ -406,9 +406,9 @@ function handleMouseOut(d, i) {
   .on("mouseout", handleMouseOut);
 ```
 
-## Chloropleth
+## Choropleth
 The world.geojson contains a lot of information. We can use these attributes to style the map.
-Let's try to make a cloropleth out of our world map. 
+Let's try to make a Choropleth out of our world map. 
 
 :arrow_forward: First, center the map in your browser, so you can view the whole world in your screen!!
 This is difficult, but go ahead and try!
@@ -433,7 +433,7 @@ var color = d3.scaleThreshold()
 
 :information_source: the `.range` is the color range. We use the Blue schema with 8 steps. 
 
-:information_source: The d3.scaleTreshold() fucntion converts our domain to our range. Here it is exactly the same, but your domain can be much bigger or smaller. The threshold scale allows you to specify arbitrary breaks in continuous data. 
+:information_source: The `d3.scaleTreshold()` function converts our domain to our range. Here it is exactly the same, but your domain can be much bigger or smaller. The threshold scale allows you to specify arbitrary breaks in continuous data. 
 
 Have a look at https://github.com/d3/d3-scale for all the D3 scales available! 
 
@@ -445,6 +445,9 @@ Have a look at https://github.com/d3/d3-scale for all the D3 scales available!
     })
 ```
 
+Do you notice that our mouse-out action resets the color of the countries to grey again? 
+
+:arrow_forward: Let's try to fix this! Make sure the countries get their right color back. If you can't manage, ask for help. 
 
 
 :arrow_right: Continue to [[D3 Step 2]]
