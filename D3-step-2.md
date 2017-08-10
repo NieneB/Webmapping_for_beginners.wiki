@@ -156,6 +156,19 @@ Let's try to give each point a different colour according to their classificatio
 })
 ```
 
-:information_source: `function(d)`
+:information_source: For every object we will check its properties, with `function(d)`, `d` is one object. 
+
+:information_source: The `if () {} else {}` checks `if` an object has the property `"#a"`. When true it returns the color red. `else if` it checks if the object has the property `#b` and when true returns the color blue. 
+If both checks are false, it returns yellow. 
+
+You can add more `else if` statement to it. Because these 2 options are not the only ones! See if you can improve it! Hava a good look at what is to find in the data.
+
+
+## Animation and transition.
+
+
+
+
+
 
 :arrow_right: Continue to [[D3 step 3]] if you feel really confident! If you are almost running out of time it might be nice to spend the last bit of the workshop on putting your map on-line! Go to the [[Hosting on Github]] to learn how! 
