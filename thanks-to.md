@@ -1,7 +1,7 @@
 # Thanks to
 In random order:
 
-- All contributors form Mapschool.io
+- All contributors from Mapschool.io
 - MaptimeBoston
 - Lyzi Diamond
 - Wikipedia
@@ -14,3 +14,7 @@ In random order:
 - Code Academy
 - tutorials of Scott Murray
 - Noah Veltman
+- Mike Bostock
+- BFRO
+- Alan McConchie
+- Beth Schechter
