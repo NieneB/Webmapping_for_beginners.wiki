@@ -369,9 +369,12 @@ function handleMouseOver(d, i) {  // Add interactivity
 Pretty straight forward no? 
 
 :information_source: So what does it do, the function is called `handleMouseOver` and takes has no arguments. 
+
 :information_source: With d3 we select the object the mouse is on and give it a new style property. `"fill" , "orange"`
 
-This only a javaScript function. You can add it to your code, but nothing will happen untill you call the function somewere else. We need to add it to the world map objects. 
+This only a javaScript function. You can add it to your code, but nothing will happen untill you call the function somewere else.
+
+:arrow_forward: Lets add it to the world map paths! 
 
 ```js
 layerWorld.selectAll("path")
@@ -386,7 +389,9 @@ layerWorld.selectAll("path")
 
 Now see what happens on your map when you move your mouse around!
 Of course we also want the color to dissapear again. For this we need a new function for the mouseout action.
-We call this function `handleMouseOut`
+We call this function `handleMouseOut`.
+
+:arrow_forward: Add it to your code. 
 
 ```js
 function handleMouseOut(d, i) {
@@ -395,7 +400,7 @@ function handleMouseOut(d, i) {
     .style("fill", "#313030")
 };
 ```
-And add the action to our layerWorld! 
+:arrow_forward: And add the action to our layerWorld! 
 
 ```js
   .on("mouseout", handleMouseOut);
@@ -422,6 +427,7 @@ To make a color scheme we need an extra d3 package. The scale-chromatic library.
 var color = d3.scaleThreshold()
     .domain(d3.range(0, 8))
     .range(d3.schemeBlues[8]);
+```
 
 :information_source: the `.domain` is the data range, the attribute we use only has values from 0 to 8. Note! If you take another attribute you should also adjust the domain accordingly!
 
