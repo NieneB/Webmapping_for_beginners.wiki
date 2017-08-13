@@ -235,4 +235,3 @@ The legend still needs a position on our page. So we need to add a bit of CSS:
 ```
 :arrow_right: Put your map online with the [[Hosting on Github]] tutorial!
 
-:arrow_right: or do the [[D3 Advanced]] assignments.
