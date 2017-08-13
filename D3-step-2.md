@@ -13,15 +13,26 @@ function handleMouseOver(d, i) {  // Add interactivity
     .style("fill", "orange");
 ```
 
-Pretty straight forward no? 
+A JavaScript function is a block of code designed to perform a particular task. A JavaScript function is executed when "something" invokes it (calls it).
+A JavaScript function is defined with the `function` keyword, followed by a `name`, followed by parentheses `()`. The parentheses may include parameter names separated by commas `(parameter1, parameter2, ...)`. The code to be executed, by the function, is placed inside curly brackets: `{}`
 
-:information_source: So what does it do, the function is called `handleMouseOver` and takes has no arguments. 
+The code inside the function will execute when "something" invokes (calls) the function:
 
-:information_source: With d3 we select the object the mouse is on and give it a new style property. `"fill" , "orange"`
+* When an event occurs (when a user clicks a button)
+*  When it is invoked (called) from JavaScript code
+*  Automatically (self invoked)
 
-This only a javaScript function. You can add it to your code, but nothing will happen until you call the function somewhere else.
+Let's explain our function
 
-:arrow_forward: Lets add it to the world map paths! 
+:information_source: Our function is called `handleMouseOver` and takes has no arguments.  
+
+:information_source: The code to be executed is a d3 function. With d3 we select the object the mouse is on and give it a new style property. `"fill" , "orange"`
+
+So this is only the function. You can add it to your code, but nothing will happen until you ivoke the function somewhere else.
+
+We want to evoke this function when the mouse is on a path. With D3 we can add a action to the objects. 
+
+:arrow_forward: Add `.on("mouseover", handleMouseOver) to the world map paths! 
 
 ```js
 layerWorld.selectAll("path")
@@ -52,6 +63,11 @@ function handleMouseOut(d, i) {
 ```js
   .on("mouseout", handleMouseOut);
 ```
+
+:arrow_forward: See if you can find any other mouse actions by using the internet.  For example `.on("mousedown", ..)` 
+Tip: any DOM event type supported by your browser may be used.
+
+:arrow_forward: Also see if you can adjust the code to be executed in the function! What do you want to make happen? 
 
 ## Data Driven Styling
 
@@ -97,19 +113,6 @@ d3.json("world.geojson", function(json) {
 :arrow_forward: Click the object and go through the nice drop down view of your dataset to explore what it contains! 
 
 The GeoJSON FeatureCollection contains Features which each exist out of properties and a geometry. 
-In our case the properties contain:
-
-  - name
-  - styleUrl
-  - styleHash
-  - StyleMapHash
-  - description
-  - timestamp
-  - stroke-width
-  - fill
-  - fill-opacity
-  - visibility
-
 
 ## Choropleth
 We can use these attributes to style the map. Let's try to make a Choropleth out of our world map. 

@@ -1,4 +1,3 @@
-
 ## Extra data
 Now we will load the Squatch Watch Data and visualize it as circles on our map. (from the leaflet starter workshop)
 
@@ -108,7 +107,6 @@ This is what it looks like:
 ]
 }
 ```
-
 :arrow_forward: 2. Put a `console.log(data);` line in your code after the call for the data to view your dataset in the browser. So you get:
 
 ``` js
@@ -226,7 +224,15 @@ As you can see there are more classes then just #a and #b.
 
 :arrow_forward: Give all other classes their own color. The points on the map, as well as the circles in the legend!
 
+The legend still needs a position on our page. So we need to add a bit of CSS:
 
+```css
+.legend{
+  position: fixed;
+  left: 10px;
+  top: 100px;
+}
+```
 :arrow_right: Put your map online with the [[Hosting on Github]] tutorial!
 
 :arrow_right: or do the [[D3 Advanced]] assignments.
