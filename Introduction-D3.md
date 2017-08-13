@@ -16,9 +16,9 @@ This can be quite convenient if your data changes. You can easily prepare your g
 
 In [[D3 step 1]] we will set up the basics to show a simple world map with D3.
 
-In [[D3 step 2]] we will add extra data from a GeoJSON file to our map and style it data-driven. 
+In [[D3 step 2]] we will add interactivity and data-driven styling. 
 
-In [[D3 step 3]] we will add a data-drive legend to our webpage. 
+In [[D3 step 3]] we will add extra data from a GeoJSON file to our map, plus a legend of the data.  
 
 ### Preparation
 
