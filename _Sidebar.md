@@ -25,6 +25,5 @@
 ## **Advanced**
 
 * [[Leaflet advanced]]
-* [[D3 advanced]]
 
 [[Interesting links]]
