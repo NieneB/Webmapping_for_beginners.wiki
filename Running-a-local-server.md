@@ -18,7 +18,20 @@ python -m SimpleHTTPServer
 On Windows:
 
 ```
-python -m http.server
+C:\pathToIndexfile\python -m SimpleHTTPServer
+```
+
+or
+
+
+```
+C:\pathToIndexfile\python.exe -m SimpleHTTPServer
+```
+
+or
+
+```
+C:\pathToIndexfile\py -m http.server
 ```
 
 Oef! But where?! 
@@ -100,9 +113,17 @@ This is where we will run our local server!
 
 :arrow_forward: To start a HTTP server on port 8000 (which is the default port), simple type:
 
+
 ```
-python -m http.server
+C:\pathToIndexfile\python -m SimpleHTTPServer
 ```
+
+or
+
+```
+C:\pathToIndexfile\py -m http.server
+```
+
 
 :arrow_forward: Now you can go to `localhost:8000/index.html` in your browser. 
 
