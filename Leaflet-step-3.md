@@ -60,7 +60,7 @@ For inspiration: the following map by [Joshua Stevens](http://www.joshuastevens.
 ![bigfoot](http://thumbnails.visually.netdna-cdn.com/SquatchWatch92YearsofBigfootSightingsintheUSandCanada_523b7482cc497.png)
 
 
-:arrow_forward: Download the [dataset](https://github.com/NieneB/Webmapping_for_beginners/blob/gh-pages/data/All_BFRO_Reports_points.geojson). 
+:arrow_forward: Download the [dataset](https://raw.githubusercontent.com/NieneB/Webmapping_for_beginners/gh-pages/workshop/data/All_BFRO_Reports_points.geojson). 
 
 :arrow_forward: Have a look at the file in your browser. Do you see how it is build up?
 
